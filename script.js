@@ -1,50 +1,48 @@
 /* ===== SOZLAMALAR ===== */
 const SONG_ID = "E8gmARGvPlI";   // Wham! – Last Christmas (rasmiy video)
-const SONG_START = 185;          // "My God" qismi (taxminiy soniya)
+const SONG_START = 171;          // 2:51
 const SONG_END = 0;              // 0 = oxirigacha
 
 const $ = s => document.querySelector(s);
 
 /* ===== TABRIKLAR ===== */
 const openings = [
-  n => `Dear <mark>${n}</mark>, as 2026 takes its final bow, pause for a second and be proud of how far you have come.`,
-  n => `<mark>${n}</mark>, you made it! 365 days, countless alarms, a few “I'll start on Monday” promises, and here you are.`,
-  n => `Hey <mark>${n}</mark>, somewhere between the lectures and the deadlines, you quietly became stronger.`,
-  n => `<mark>${n}</mark>, if 2026 were a movie, some of the best scenes would have you in them.`,
-  n => `To <mark>${n}</mark>: this year tested your patience, your sleep schedule and your phone battery. You survived all three.`,
-  n => `<mark>${n}</mark>, not every day of 2026 was easy, and that is exactly why you deserve this moment.`,
-  n => `Good news, <mark>${n}</mark>: the sequel to your story starts in a few days, and the main character is in great form.`,
-  n => `<mark>${n}</mark>, before the clock strikes twelve, TH-226 wants you to know that you are a part of what made this year warm.`
+  n => `<mark>${n}</mark>, as the last lights of 2026 glow, may you see how beautifully you have grown.`,
+  n => `Dear <mark>${n}</mark>, this year was brighter because you were in it.`,
+  n => `<mark>${n}</mark>, somewhere tonight a star is shining just for you.`,
+  n => `Dear <mark>${n}</mark>, pause for one quiet moment. You made it, and you made it beautifully.`,
+  n => `<mark>${n}</mark>, every great story has a heart, and yours has so much light in it.`,
+  n => `To <mark>${n}</mark>, with the warmest wishes of a winter night.`,
+  n => `<mark>${n}</mark>, the world is a little kinder with your smile in it.`,
+  n => `Dear <mark>${n}</mark>, may tonight wrap you in warmth and wonder.`
 ];
 const middles = [
-  "Every laugh, every challenge and every little victory became part of your story.",
-  "The things that once felt impossible are now just stories you tell with a smile.",
-  "Even the exams that looked like final bosses could not stop you.",
-  "Some plans worked, some turned into memes, and all of them taught you something.",
-  "Your kindness was noticed, even on the days when nobody said it out loud.",
-  "You showed up, even on mornings when your bed made a very convincing argument.",
-  "Keep the good memories close and leave the heavy ones in December."
+  "You carried your hopes through every season, and they are still shining.",
+  "The hard days taught you strength. The good days showed you why it was worth it.",
+  "Keep the laughter, keep the friends, and leave the heavy things behind with the old year.",
+  "Your quiet courage did more than you will ever know.",
+  "Every small step you took has brought you closer to something wonderful.",
+  "You are not the same person who began this year. You are braver.",
+  "The best of you is not behind you. It is only just beginning."
 ];
 const wishes = [
-  "May 2027 bring you new adventures, genuine happiness and success bigger than your plans.",
-  "May 2027 give you brave ideas, loyal friends and grades that surprise even you.",
-  "In 2027, may your phone stay charged, your heart stay light and your goals come closer every week.",
-  "May the new year open doors you have not even knocked on yet. Walk in with confidence.",
-  "May 2027 be full of health for your family, peace in your mind and reasons to laugh until it hurts.",
-  "Dream loudly in 2027, work quietly, and let your results make the noise.",
-  "May your 2027 have less stress, more sleep and at least one story that sounds too good to be true."
+  "May 2027 greet you with open doors, joyful mornings and dreams that come true.",
+  "May your new year be soft where you need rest and golden where you dare to shine.",
+  "In 2027, may happiness find you often and stay a little longer each time.",
+  "May your family be healthy, your heart be light and your plans take flight.",
+  "May every month of 2027 bring you one more reason to smile.",
+  "May success walk beside you, and may love always know your address.",
+  "May 2027 be the year you look back on and whisper: that was magical."
 ];
 const secrets = [
-  "Your best chapter is still waiting to be written.",
-  "May your dreams become plans and your plans become achievements.",
-  "Keep shining. The world needs your energy.",
-  "Something you are hoping for is closer than you think.",
-  "The courage you are waiting for is already yours.",
-  "In 2027, say yes to the thing that scares you a little.",
-  "Someone is grateful you exist. Probably more than one someone.",
-  "Small steps still count. Take the next one.",
-  "Your future self is already proud of you.",
-  "Luck is coming. Please keep your notifications on."
+  "Your best chapter begins at midnight.",
+  "What you are hoping for is already on its way.",
+  "Shine gently. The world can see you.",
+  "Something beautiful is waiting for you in 2027.",
+  "You are someone's favourite reason to smile.",
+  "The courage you need is already yours.",
+  "Dream bigger. The year is wide enough.",
+  "Good things are learning your name."
 ];
 
 /* Bir xil ism doim bir xil tabrik oladi */
@@ -65,45 +63,55 @@ const SPECIAL = {
   lola: {
     video: "video_2026-12-30_11-10-59.mp4",
     lines: [
-      "<mark>Lola</mark>, ismingizda bahorning o'zi bor: qish o'rtasida ham uni eshitgan odamning ko'ngli isiydi.",
-      "Lola qor ostida sabr bilan kutadi, vaqti kelganda esa butun dalani yoritadi. Sizning ham eng chiroyli faslingiz oldinda.",
-      "2027-yil sizga nozik quvonchlar, katta g'alabalar va hech qachon so'lmaydigan tabassum olib kelsin."
+      "<mark>Lola</mark>, your name means tulip, and like a tulip you bring spring even to the heart of winter.",
+      "You bloom in your own time, with a grace that no one can hurry and no frost can take away.",
+      "May 2027 bring you gentle joys, bright victories and a smile that never fades."
     ],
-    secret: "Har bir lolaning o'z bahori bor. Sizniki boshlanmoqda."
+    secret: "Every tulip has its spring. Yours is beginning."
   }
 };
 SPECIAL.lolaxon = SPECIAL["лола"] = SPECIAL.lola;
 
-/* ===== 3D SOVG'ALAR (Microsoft Fluent Emoji, MIT) ===== */
-const ICONS = "https://cdn.jsdelivr.net/npm/@lobehub/fluent-emoji-3d@1.1.0/assets/";
+/* ===== SOVG'A RASMLARI (AI, gifts/ papkasi) ===== */
 const GIFTS = [
-  [/telefon|phone|iphone|samsung|ayfon|redmi/, "1f4f1", "Zaryadi ham uzoqqa yetsin!"],
-  [/noutbuk|laptop|macbook|kompyuter|computer/, "1f4bb", "Katta loyihalar shundan boshlansin."],
-  [/mashina|\bcar\b|avto|bmw|mers|malibu|gentra|cobalt/, "1f3ce-fe0f", "Yo'llaringiz doim ravon bo'lsin."],
-  [/\buy(im|li)?\b|house|home|kvartira|hovli/, "1f3e1", "Ichi kulgi va issiqlikka to'lsin."],
-  [/pul|money|boylik|maosh|dollar|biznes|business/, "1f4b0", "Halol bo'lsin, barakali bo'lsin."],
-  [/sog'l|sog'liq|salomat|health/, "1f49a", "Eng katta boylik shu. Doim sog' bo'ling."],
-  [/sevgi|muhabbat|love|baxt|happ|oila|family/, "1f496", "Sizni chin dildan qadrlaydiganlar ko'p bo'lsin."],
-  [/o'qish|grant|baho|stipend|exam|imtihon|study|diplom|universit|sessiya/, "1f393", "Sessiya oson, natija a'lo bo'lsin!"],
-  [/sayohat|travel|safar|dubay|dubai|parij|paris|umra|haj|turk|korea|koreya|amerika|usa/, "2708-fe0f", "Chamadonni tayyorlab qo'ying."],
-  [/soat|watch/, "231a", "Har daqiqangiz mazmunli o'tsin."],
-  [/quloqchin|naushnik|airpods|headphone|musiqa|music/, "1f3a7", "Sevimli qo'shiqlaringiz tinmasin."],
-  [/mushuk|\bcat\b|kitten/, "1f431", "Uyingizga mo'mingina do'st keladi."],
-  [/kuchuk|\bdog\b|puppy/, "1f436", "Eng sodiq do'st sizni kutyapti."],
-  [/velosiped|\bbike\b/, "1f6b2", "Shamoldek yeling!"],
-  [/uzuk|to'y|ring|nikoh/, "1f48d", "Eng chiroyli kunlar oldinda."],
-  [/futbol|football|to'p/, "26bd", "Hal qiluvchi golni siz urasiz."]
+  [/headphone|airpods|quloqchin|naushnik/, "headphones", "May every song find you happy."],
+  [/tablet|ipad|planshet/, "tablet", "For every bright idea you have."],
+  [/phone|telefon|samsung|ayfon|redmi/, "phone", "May it always ring with good news."],
+  [/laptop|macbook|noutbuk|computer|kompyuter/, "laptop", "For the great things you are about to build."],
+  [/moto/, "moto", "Ride safely toward everything you love."],
+  [/\bcars?\b|mashina|avto|bmw|mercedes|mers|malibu|gentra|cobalt/, "car", "May every road lead you somewhere beautiful."],
+  [/house|home|apartment|flat\b|\buy(im|li)?\b|kvartira|hovli/, "house", "May it always be full of light and laughter."],
+  [/money|rich|pul|boylik|dollar|salary|maosh|business|biznes/, "money", "May abundance follow your honest work."],
+  [/health|sog'l|salomat/, "health", "The most precious gift of all. Stay well, always."],
+  [/love|family|happ|sevgi|muhabbat|oila|baxt|flower|gul/, "love", "May your heart always feel at home."],
+  [/study|exam|grant|univers|diplom|grade|o'qish|imtihon|baho|sessiya|ielts/, "study", "Your hard work is about to bloom."],
+  [/travel|trip|journey|sayohat|safar|dubai|dubay|paris|parij|umrah|umra|hajj|haj\b|turkey|turkiya|korea|koreya|america|amerika|usa/, "travel", "The world is waiting for you. Pack your dreams."],
+  [/watch|soat/, "watch", "May all your moments be golden."],
+  [/\bcats?\b|kitten|mushuk/, "cat", "A tiny friend with a very big heart."],
+  [/\bdogs?\b|puppy|kuchuk/, "dog", "Loyal love, wrapped with a bow."],
+  [/bike|bicycle|velosiped/, "bike", "May the wind always be on your side."],
+  [/\bring\b|wedding|uzuk|to'y|nikoh/, "ring", "For a love that lasts forever."],
+  [/football|soccer|futbol/, "football", "The winning goal is yours."],
+  [/camera|kamera|foto/, "camera", "Capture every moment worth keeping."],
+  [/playstation|ps5|ps4|xbox|console|game|o'yin|pristavka/, "console", "Level up in every way this year."],
+  [/shoes|sneaker|krossovka|tufli|poyabzal/, "shoes", "Step into the new year in style."],
+  [/\bbag\b|sumka/, "bag", "Carry only good things into 2027."],
+  [/dress|ko'ylak|libos/, "dress", "Made for your brightest evening."],
+  [/perfume|atir/, "perfume", "May you leave a lovely memory everywhere."],
+  [/\bjob\b|work|career|\bish(im)?\b/, "job", "The right door is about to open."],
+  [/cake|sweet|chocolate|tort|shirinlik/, "sweets", "May your year be every bit as sweet."]
 ];
-function showGift(text) {
+function findGift(text) {
   const key = text.toLowerCase().replace(/[‘’`ʻʼ]/g, "'");
-  const found = GIFTS.find(([re]) => re.test(key)) || [0, "1f381", "Buni yuragingizda saqlang, albatta ushaladi."];
-  $("#art").innerHTML = `<div class="show3d"><div class="rays"></div><div class="ring"></div><div class="ring two"></div>
-    <div class="float"><img id="toy" alt="" src="${ICONS}${found[1]}.webp"></div>
-    <i style="--x:8%;--y:22%">✦</i><i style="--x:86%;--y:14%">✦</i><i style="--x:80%;--y:66%">✦</i><i style="--x:12%;--y:70%">✦</i></div>
-    <p>${escapeHTML(text)}</p><small>${found[2]}</small>`;
-  $("#toy").onerror = e => { e.target.src = ""; e.target.replaceWith(String.fromCodePoint(...found[1].split("-").map(x => parseInt(x, 16)))); };
+  return GIFTS.find(([re]) => re.test(key)) || [0, "gift", "Santa has written it down. Believe, and watch it come true."];
 }
-const special = () => SPECIAL[$("#person").textContent.toLowerCase().split(/[ -]/)[0]];
+function showGift(text) {
+  const [, file, line] = findGift(text);
+  $("#art").innerHTML = `<div class="photo"><div class="rays"></div><figure><img alt="" src="gifts/${file}.jpg"></figure></div>
+    <p>Your wish: ${escapeHTML(text)}</p><small>${line}</small>`;
+}
+const firstWord = name => (name.toLowerCase().match(/\p{L}+/u) || [""])[0];
+const special = () => SPECIAL[firstWord($("#person").textContent)];
 
 /* ===== SAHNALAR ===== */
 let current = "intro", secretText = "", opened = false;
@@ -126,7 +134,7 @@ $("#form").addEventListener("submit", e => {
   e.preventDefault();
   const name = cleanName($("#who").value);
   if (!/\p{L}/u.test(name)) {
-    $("#error").textContent = "Please write your name first ✨ Avval ismingizni yozing.";
+    $("#error").textContent = "Please write your name first ✨";
     const f = $("#form input");
     f.classList.remove("shake"); void f.offsetWidth; f.classList.add("shake"); f.focus();
     return;
@@ -135,7 +143,8 @@ $("#form").addEventListener("submit", e => {
   $("#who").blur();
   const key = name.toLowerCase();
   $("#person").textContent = name;
-  const vip = SPECIAL[key.split(/[ -]/)[0]];
+  const vip = SPECIAL[firstWord(name)];
+  if (vip) { $("#clip").src = vip.video; $("#clip").load(); }   // oldindan yuklab qo'yamiz
   const lines = vip ? vip.lines : [pick(openings, key + "a")(escapeHTML(name)), pick(middles, key + "b"), pick(wishes, key + "c")];
   $("#message").innerHTML = lines.map((l, i) => `<p class="r" style="--d:${1.9 + i}s">${l}</p>`).join("");
   secretText = vip ? vip.secret : pick(secrets, key + "d");
@@ -147,12 +156,13 @@ $("#form").addEventListener("submit", e => {
 $("#wishForm").addEventListener("submit", e => {
   e.preventDefault();
   if (!$("#wish").value.trim()) {
-    $("#wishError").textContent = "Avval tilagingizni yozing ✨";
+    $("#wishError").textContent = "Santa is waiting… write your wish ✨";
     $("#wish").focus();
     return;
   }
   $("#wishError").textContent = "";
   $("#wish").blur();
+  new Image().src = `gifts/${findGift($("#wish").value)[1]}.jpg`;
   go("greet");
 });
 
@@ -163,6 +173,7 @@ function reveal() {
   $("#box").hidden = true;
   $("#present").hidden = false;
   if (!special()) showGift($("#wish").value.trim());
+  if (special()) $("#clip").play().catch(() => { $("#clip").controls = true; });
   const r = $("#present").getBoundingClientRect();
   burst(r.left + r.width / 2, r.top + r.height / 3, 90, 4.5);
 }
@@ -175,12 +186,14 @@ function resetGift() {
   $("#art").innerHTML = "";
   stopClip();
   $("#clip").hidden = true;
+  $("#clip").controls = false;
   $("#secret").textContent = "";
   $("#secret").classList.remove("show");
   $("#giftTitle").textContent = "One last surprise...";
   $("#open").hidden = false;
   $("#toFinale").hidden = true;
 }
+$("#clip").addEventListener("click", () => $("#clip").play().catch(() => {}));
 $("#open").addEventListener("click", () => {
   if (opened) return;
   opened = true;
@@ -194,7 +207,9 @@ $("#open").addEventListener("click", () => {
   if (vip) {
     // video bosish paytida yuklanadi va o'ynaydi (iPhone shuni talab qiladi)
     clip.onerror = () => { clip.hidden = true; showGift($("#wish").value.trim()); };
-    clip.src = vip.video;
+    if (!clip.getAttribute("src")) clip.src = vip.video;
+    clip.controls = false;
+    clip.currentTime = 0;
     clip.muted = true;
     clip.hidden = false;
     clip.play().catch(() => {});
