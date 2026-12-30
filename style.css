@@ -113,12 +113,32 @@ input::placeholder{color:#dfe6f766;font-size:1.3rem}
 #wishError{min-height:1.4em;color:#ffb4a2;font-size:.9rem}
 body[data-scene=santa] .sky{filter:hue-rotate(-12deg) brightness(1.1)}
 #present{display:flex;flex-direction:column;align-items:center;gap:8px;animation:emerge 1.4s cubic-bezier(.2,.8,.2,1) both}
-#art{display:flex;flex-direction:column;align-items:center;gap:6px}
+#art{display:flex;flex-direction:column;align-items:center;gap:4px}
 #art:empty{display:none}
-#art svg{width:min(200px,26vh);height:min(200px,26vh);fill:none;stroke:var(--gold2);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 8px #ffd77a)}
-#art path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.5s ease forwards;animation-delay:calc(.5s + var(--i)*.25s)}
-#art p{font:italic 600 1.7rem var(--serif);color:var(--gold);max-width:22ch;overflow-wrap:anywhere}
-#art small{letter-spacing:.08em;opacity:.8}
-#clip{max-width:min(340px,100%);max-height:48vh;border-radius:16px;border:1px solid var(--gold);box-shadow:0 0 44px #ffd77a77;background:#000}
+.show3d{--s:min(250px,30vh);position:relative;width:var(--s);height:var(--s);display:grid;place-items:center;perspective:700px}
+.rays{position:absolute;inset:-28%;border-radius:50%;background:repeating-conic-gradient(#ffdf8a55 0 7deg,transparent 7deg 22deg);-webkit-mask:radial-gradient(#000,transparent 68%);mask:radial-gradient(#000,transparent 68%);animation:spin 18s linear infinite}
+.ring{position:absolute;bottom:2%;width:86%;aspect-ratio:1;border-radius:50%;border:2px solid var(--gold);box-shadow:0 0 26px #ffd77a,inset 0 0 26px #ffd77a88;transform:rotateX(76deg);transform-origin:50% 100%;animation:pulse2 2.4s ease-in-out infinite}
+.ring.two{width:62%;bottom:6%;animation-delay:1.2s}
+.float{position:relative;width:74%;height:74%;display:grid;place-items:center;font-size:calc(var(--s)*.55);animation:float 4.5s ease-in-out infinite;transform-style:preserve-3d}
+#toy{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 18px 18px #0009) drop-shadow(0 0 22px #ffd77a99);animation:pop 1.5s cubic-bezier(.2,1.5,.4,1) both}
+.show3d i{position:absolute;left:var(--x);top:var(--y);font-style:normal;color:var(--gold2);text-shadow:0 0 10px #ffd77a;animation:pulse 1.8s ease-in-out infinite}
+#art p{font:700 1.7rem var(--serif);color:var(--gold2);max-width:22ch;overflow-wrap:anywhere;text-shadow:0 0 18px #ffd77a88}
+#art small{font-size:.95rem;opacity:.85;max-width:30ch}
+#clip{width:min(340px,100%,46vh);aspect-ratio:1;object-fit:cover;border-radius:24px;border:2px solid var(--gold);box-shadow:0 0 0 6px #e9c77b22,0 0 60px #ffd77a99;background:#000}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0) rotateY(-24deg) rotate(-3deg)}50%{transform:translateY(-14px) rotateY(24deg) rotate(3deg)}}
+@keyframes pop{from{opacity:0;transform:scale(.1) rotate(-200deg)}}
+@keyframes pulse2{50%{opacity:.45}}
 @keyframes draw{to{stroke-dashoffset:0}}
 @keyframes emerge{from{opacity:0;transform:translateY(90px) scale(.3)}}
+/* Telefonda sovg'a va tugma pleyer ustida sig'ishi uchun */
+@media (max-width:600px){
+  body.music #gift{gap:8px;padding:50px 16px 8px}
+  body.music #gift h2{font-size:1.75rem}
+  body.music .show3d{--s:min(190px,24vh)}
+  body.music #clip{width:min(270px,33vh)}
+  body.music #art p{font-size:1.3rem}
+  body.music #art small{font-size:.82rem}
+  body.music #gift .secret{font-size:1.1rem;min-height:0}
+  body.music #gift .btn{padding:11px 22px}
+}

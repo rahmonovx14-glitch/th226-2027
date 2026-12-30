@@ -44,13 +44,13 @@
 
   <section class="scene" id="santa">
     <p class="kicker r" style="--d:.2s">QORBOBOGA XAT</p>
-    <h2 class="r" style="--d:.5s">Qorbobodan nima tilaysiz?</h2>
-    <p class="lead r" style="--d:.9s">Write your wish. Keyin uni sovg'a qutisidan qidiring ✨</p>
+    <h2 class="r" style="--d:.5s">Qorbobo, menga…</h2>
+    <p class="lead r" style="--d:.9s">Ichingizdagini yozing. Qutini ochganingizda ko'rasiz.</p>
     <form id="wishForm" class="r" style="--d:1.3s" novalidate>
       <label for="wish" class="sr">Your wish</label>
-      <input id="wish" type="text" maxlength="60" autocomplete="off" placeholder="Masalan: telefon, sayohat…">
+      <input id="wish" type="text" maxlength="60" autocomplete="off" placeholder="telefon, mashina, sayohat…">
       <p id="wishError" role="alert"></p>
-      <button class="btn" type="submit">QORBOBOGA YUBORISH ❄</button>
+      <button class="btn" type="submit">XATNI YUBORISH ✉</button>
     </form>
   </section>
 
@@ -72,7 +72,7 @@
     </div>
     <div id="present" hidden>
       <div id="art"></div>
-      <video id="clip" playsinline controls preload="none" hidden></video>
+      <video id="clip" muted loop playsinline preload="auto" hidden></video>
     </div>
     <p class="secret" id="secret" aria-live="polite"></p>
     <button class="btn" id="open" type="button">OPEN YOUR GIFT</button>
