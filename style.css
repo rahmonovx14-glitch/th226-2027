@@ -108,3 +108,17 @@ input::placeholder{color:#dfe6f766;font-size:1.3rem}
   body.music .card{font-size:.88rem;line-height:1.5;gap:6px}
   body.music .secret{font-size:1.25rem}
 }
+
+/* Qorbobo tilagi va quticha ichidan chiqadigan sovg'a */
+#wishError{min-height:1.4em;color:#ffb4a2;font-size:.9rem}
+body[data-scene=santa] .sky{filter:hue-rotate(-12deg) brightness(1.1)}
+#present{display:flex;flex-direction:column;align-items:center;gap:8px;animation:emerge 1.4s cubic-bezier(.2,.8,.2,1) both}
+#art{display:flex;flex-direction:column;align-items:center;gap:6px}
+#art:empty{display:none}
+#art svg{width:min(200px,26vh);height:min(200px,26vh);fill:none;stroke:var(--gold2);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 8px #ffd77a)}
+#art path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.5s ease forwards;animation-delay:calc(.5s + var(--i)*.25s)}
+#art p{font:italic 600 1.7rem var(--serif);color:var(--gold);max-width:22ch;overflow-wrap:anywhere}
+#art small{letter-spacing:.08em;opacity:.8}
+#clip{max-width:min(340px,100%);max-height:48vh;border-radius:16px;border:1px solid var(--gold);box-shadow:0 0 44px #ffd77a77;background:#000}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes emerge{from{opacity:0;transform:translateY(90px) scale(.3)}}

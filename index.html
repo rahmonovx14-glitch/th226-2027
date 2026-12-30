@@ -42,6 +42,18 @@
     </form>
   </section>
 
+  <section class="scene" id="santa">
+    <p class="kicker r" style="--d:.2s">QORBOBOGA XAT</p>
+    <h2 class="r" style="--d:.5s">Qorbobodan nima tilaysiz?</h2>
+    <p class="lead r" style="--d:.9s">Write your wish. Keyin uni sovg'a qutisidan qidiring ✨</p>
+    <form id="wishForm" class="r" style="--d:1.3s" novalidate>
+      <label for="wish" class="sr">Your wish</label>
+      <input id="wish" type="text" maxlength="60" autocomplete="off" placeholder="Masalan: telefon, sayohat…">
+      <p id="wishError" role="alert"></p>
+      <button class="btn" type="submit">QORBOBOGA YUBORISH ❄</button>
+    </form>
+  </section>
+
   <section class="scene" id="greet">
     <p class="kicker r" style="--d:.3s">HAPPY NEW YEAR,</p>
     <h2 class="person r" style="--d:1s" id="person"></h2>
@@ -57,6 +69,10 @@
         <i class="face front"></i><i class="face back"></i><i class="face left"></i><i class="face right"></i><i class="face bottom"></i>
         <div class="lid"><i class="face top"></i><i class="face lf"></i><i class="face lb"></i><i class="face ll"></i><i class="face lr"></i><b class="bow"></b></div>
       </div>
+    </div>
+    <div id="present" hidden>
+      <div id="art"></div>
+      <video id="clip" playsinline controls preload="none" hidden></video>
     </div>
     <p class="secret" id="secret" aria-live="polite"></p>
     <button class="btn" id="open" type="button">OPEN YOUR GIFT</button>
